@@ -1,0 +1,13 @@
+interface:
+  display_name: Anglo-American Literary Research
+  short_description: Revise academic prose and build arguments with evidence
+  default_prompt: 用 $anglo-american-literary-research 指出这段论文里最需要改的一句，解释原因，并保留我的语气和引文。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
