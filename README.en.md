@@ -1,7 +1,5 @@
 # Anglo-American Literary Research
 
-# Anglo-American Literary Research
-
 An assistant for graduate research in British and American literature. Bring a research question, a passage, or a draft to prioritize readings, develop an argument, revise sentences, or check citations. In a revision, it identifies the missing evidence or inference and proposes wording grounded in the text. An available Humanizer can help refine academic Chinese.
 
 Download and unzip this repository. Rename the extracted folder `anglo-american-literary-research` and place it in `.agents/skills/` at the root of your Codex project. Keep `SKILL.md` and the accompanying folders together.
