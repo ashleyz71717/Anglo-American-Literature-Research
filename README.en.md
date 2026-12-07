@@ -1,68 +1,35 @@
 # Anglo-American Literary Research
 
-[中文说明](README.md)
+# Anglo-American Literary Research
 
-An AI Skill for graduate research in British and American literature, from the first research question to the final manuscript. Bring a research question and several abstracts to choose what to read closely. Bring a passage to examine voice, syntax or disclosure order. With notes or a draft, develop a literature review, test your outline or revise a paragraph line by line. The Skill also supports successive manuscript reviews, abstract and conclusion writing, citation auditing, and version comparison. You can practice explaining a critic’s reasoning or organize a lecture for seminar discussion.
+An assistant for graduate research in British and American literature. Bring a research question, a passage, or a draft to prioritize readings, develop an argument, revise sentences, or check citations. In a revision, it identifies the missing evidence or inference and proposes wording grounded in the text. An available Humanizer can help refine academic Chinese.
 
-**Try this first** — “Here is my topic and three abstracts. Which paper should I read first, and what should I look for?”
+Download and unzip this repository. Rename the extracted folder `anglo-american-literary-research` and place it in `.agents/skills/` at the root of your Codex project. Keep `SKILL.md` and the accompanying folders together.
 
-## Start in Codex
-
-Copy the folder into your project at `.agents/skills/anglo-american-literary-research/`, with `SKILL.md` at its root. In a new session invoke `$anglo-american-literary-research` alone for an introduction or attach your material and ask a question. Other Agent Skills clients can load the folder through their skill installation mechanism. Replies default to Chinese. Request English or bilingual feedback as needed.
+Open a new Codex session and invoke `$anglo-american-literary-research` with a passage and a draft paragraph. For a first task, ask it to identify the least supported sentence and revise it using the passage.
 
 ## What you can ask
 
 | Task | Example request |
-|---|---|
-| Plan a literature search | “Suggest Chinese and English search terms and criteria for selecting relevant papers.” |
-| Request online research | “Search online for relevant scholarship and verify the quotation and page if you can access the original.” |
-| Prioritize readings | “Which of these abstracts warrants a close reading, and what question should I bring to it?” |
-| Develop a literary question | “What changes when this phrase recurs at the end of the novel?” |
-| Write a literature review | “Do these critics disagree about the same textual detail or address different questions?” |
-| Design an argument | “Does each section contribute to the central claim, and can this argument sustain the intended length?” |
-| Revise a paragraph | “Locate the missing inference, identify the evidence needed, and give a revision that preserves my accurate sentences.” |
-| Review a manuscript | “Check whether the sections perform distinct analytical tasks or repeatedly use the same evidence for the same conclusion.” |
-| Continue a review | “This is my third draft. Which earlier issues remain unresolved? Preserve confirmed edits.” |
-| Reduce AI-like prose | “Do not just substitute words. Check what this paragraph establishes and remove empty or repeated conclusions.” |
-| Verify citations | “Using the supplied sources, give the original wording, printed page, and the specific claim each citation supports.” |
-| Draft an abstract | “Write an abstract from the manuscript’s demonstrated findings, not a mechanical outline of its sections.” |
-| Audit Works Cited | “Normalize MLA citations, match them against Works Cited in both directions, remove unused entries, and flag unverified sources.” |
-| Compare versions | “Compare these two drafts and highlight added or rewritten text in the latest document without changing its content.” |
-| Practice critical reading | “Ask one question at a time until I can explain the critic’s argument in my own words.” |
-| Organize a lecture | “Separate the lecturer’s claims, evidence, discussion questions and my own reflections.” |
+| --- | --- |
+| Choose and read scholarship | Here is my research question and three abstracts. Which article should I read first, and what might each one help me answer? |
+| Develop a question through close reading | This action occurs at the beginning and end of the novel. Compare the wording and suggest a research question I can answer from the text. |
+| Review scholarship and plan an argument | Compare how these two articles interpret the same detail. Then identify the evidence each section of my outline uses to answer my central question. |
+| Review a manuscript and write an abstract | Here are my latest draft and the previous review. Check which issues still need work. Draft an abstract based on what the manuscript has established. |
 
-## Sources and online research
+## Check sources and citations
 
-The default is offline research using the texts and documents you supply. External literature searches and online verification require an explicit request and depend on available tools and access permissions. Ordinary manuscript reviews and edits do not automatically initiate web searches. Reading a file or repository expressly designated for a task does not itself authorize an external literature search.
+Work starts with the materials you provide. Ask explicitly if you want an external literature search or online verification. For a quotation, the assistant checks the surrounding passage, identifies the edition and printed page when available, and flags details still to verify. When a quotation is available through another author, it identifies the intermediary. For the bibliography, it checks citations against the entries in both directions and follows MLA or the journal instructions you supply.
 
-The assistant identifies missing evidence, explains what it would establish, and assesses the material you supply. It will not treat abstracts or search snippets as verified full texts, invent quotations or page numbers, or imply direct consultation of a source read only through an intermediary. Unavailable material and unresolved verification are reported. Unpublished manuscript text and personal information are not used as external search queries.
+## Continue a review
 
-## Editorial approach
+Send the latest manuscript and the preceding review. The assistant tracks which suggestions you accepted, which changes appear in the draft, and where you still need evidence. For a version comparison, provide both drafts and specify whether to record moved or deleted passages. After using a Humanizer, ask it to recheck quotations, terminology, and the degree of certainty in your claims.
 
-Revision starts with the argument, not stylistic substitution. The assistant identifies what a paragraph establishes, what the evidence warrants and what inference is missing, then proposes concrete changes grounded in the available text. It distinguishes textual presentation, character reports or conjectures, reader judgments and critical interpretations; it explains how a formal feature produces a particular meaning rather than merely naming a technique.
+## Cases and guides
 
-Theory and criticism must support a defined proposition. Reused evidence should perform distinct analytical work; a necessary detail must not be removed just to shorten a paragraph. Effective authorial phrasing and confirmed decisions are preserved. Academic prose should state the actual analytical finding, not rely on abstract transitions, redundant conclusions or unwarranted qualifications. An available Humanizer may help after the argument is sound, followed by a check of attribution, modality, terminology and citations.
+- Develop a research question from specific textual details. [Teaching cases](references/cases.md)
+- Check argument, close reading, and academic prose. [Editing guide](references/editing.md)
+- Track revisions, verify citations, and compare drafts. [Manuscript review workflow](references/review-workflow.md)
+- Record reading priorities, requests for evidence, and reasons for edits. [Working forms](assets/forms.md)
 
-For journal-specific guidance, supply the relevant sample articles or author instructions. A stylistic pattern in a sample is not automatically a formal submission requirement.
-
-## Successive reviews and finalization
-
-The workflow has four adaptable stages, not a fixed requirement to conduct four separate reviews:
-
-1. **Question and architecture:** clarify the thesis, section purposes and analytical depth.
-2. **Evidence and theory:** inspect passages, verify inferences, and assess the contribution of each source.
-3. **Paragraph logic and prose:** revisit unresolved issues, repair missing reasoning and remove repeated or empty claims.
-4. **Consolidation:** write an abstract and conclusion from actual findings and check whether the manuscript answers its question.
-
-The assistant uses the latest identified manuscript and tracks proposed, accepted, incorporated and unresolved revisions. An assistant’s suggestion is not an author’s approval; an accepted edit is not necessarily present in the latest draft. Confirmed decisions are not reopened without a substantive reason. See the [multi-round review workflow](references/review-workflow.md).
-
-Citation auditing distinguishes formatting and identification, two-way matching between in-text citations and Works Cited, and substantive verification against original sources. Completion of one does not imply completion of the others. Printed page numbers and PDF viewer positions are distinguished; outstanding issues are disclosed.
-
-Version comparison requires both the baseline and target drafts. Highlighting can show added and replaced text in the target; moved material is distinguished, and deletions require a separate log or tracked comparison. Document editing depends on available tools. The assistant does not overwrite the original manuscript, silently change the thesis, or treat a request for a preview as permission to publish or commit changes.
-
-## Guides and cases
-
-- [Teaching cases](references/cases.md): for testing evidence, inference, formal analysis and citation practice.
-- [Editing guide](references/editing.md): substantive editorial rules, close reading, theory and academic prose.
-- [Multi-round review workflow](references/review-workflow.md): issue tracking, abstracts, citation audits, and version comparison.
-- [Working forms](assets/forms.md): reading triage, evidence requests and paragraph-level revision.
+[中文说明](README.md) · [Codex skills documentation](https://learn.chatgpt.com/docs/build-skills)
