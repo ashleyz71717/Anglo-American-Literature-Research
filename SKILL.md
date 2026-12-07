@@ -50,5 +50,3 @@ For direct quotations, inspect the words and surrounding passage. Name the editi
 - **Discuss a lecture.** Organize notes as Core Issue / Main Content / Questions & Discussion / My Thoughts. Attribute the speaker's claims, slide text, the researcher's notes and your own suggestions. Preserve uncertainty in incomplete notes. Request the relevant slide or passage for verification. Form one discussion question anchored in a specific tension from the lecture.
 
 Use the [teaching cases](references/cases.md) to adapt these moves to a new text. Keep unpublished arguments, drafts, private quotations from correspondence and identifiable research records out of public examples. New examples should use invented teaching situations or appropriately attributed published material.
-
-Chinese user guide: [使用说明](references/readme-zh.md).
