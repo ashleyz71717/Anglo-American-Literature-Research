@@ -2,6 +2,26 @@
 
 The first three exercises retain the existing DeLillo seminar cases, built around published criticism. Use the supplied texts for any account of a critic's reasoning or page-specific claim. The remaining cases are invented, author-independent exercises for applying the mandatory editorial rules. They contain no unpublished research arguments or excerpts from a researcher's private manuscript.
 
+## Kazuo Ishiguro, *Klara and the Sun* | Recognition and replacement
+
+How does the novel use the changes in the Mother’s treatment of Klara to show the limits of recognizing Klara as a person in her own right? Begin at Morgan’s Falls, where the Mother asks Klara to imitate Josie. Read the instructions and corrections alongside Klara’s account of the encounter. In Capaldi’s studio, trace the move from imitating Josie to being asked to take her place. Finally, read the Mother’s refusal to let Capaldi dismantle Klara alongside Klara’s eventual placement in the Yard. Use these three stages to build one argument about the kind of recognition Klara receives. 
+
+## William Faulkner, *Absalom, Absalom!* | Kinship in a letter and a photograph
+
+How do the tellers use the letter and photograph associated with Charles Bon to reconstruct his place in the Sutpen family? Begin with the route by which the letter reaches Quentin. Mark which details it supplies and which are added by the people who pass it on. Then compare Mr. Compson’s identification of the people in the photograph with the meaning Quentin and Shreve assign to it in their reconstruction. Follow the same evidence across both accounts and show how each teller’s assumptions about race and kinship affect Bon’s place in the family. 
+
+## Frank Herbert, *Dune Messiah* | Fremen custom and imperial power
+
+How do Paul’s two responses to the Fremen custom concerning blindness show the constraints that Fremen law places on imperial power? Begin with Paul’s exchange with Stilgar after the stone burner attack. Pay attention to the way Paul invokes prescient vision to argue that the custom does not apply to him. Use Korba’s trial to examine how Fremen procedure can be invoked in the emperor’s presence. Then return to Paul’s walk into the desert and compare how the custom is understood and applied in the two blindness scenes. Keep the trial in the argument insofar as it clarifies the authority of Fremen law in the final scene. 
+
+## Ernest Hemingway, “A Clean, Well-Lighted Place” | The conditions of staying after dark
+
+How does the contrast between the café and the bar establish the conditions in which someone can spend the late hours with dignity? Begin with the two waiters’ disagreement over closing time and the old customer’s departure. Then trace the older waiter’s thoughts after he switches off the light, including his reworking of a prayer, to establish what he values about the café. Compare that account with the description of the bar, his brief exchange with the barman, and the prospect of waiting for daylight at home. Use the sequence to assess the roles of light, order, and being allowed to stay.
+
+## William Shakespeare, *Henry IV, Part 1* | How a reputation for bravery is made
+
+How do Hal’s different responses to Falstaff’s two boasts show how a reputation for bravery is made in the play? Begin with Hal’s exposure of Falstaff’s account of the robbery in Act 2, Scene 4. At Shrewsbury in Act 5, Scene 4, track what the audience sees in Hal’s fight with Hotspur before Falstaff recounts the encounter. End with Hal’s willingness to embellish Falstaff’s story. Use the audience’s knowledge of the action and Hal’s authority as a witness to examine how a performance of bravery acquires public credit.
+
 ## Invented case 1 | a report is not an observation
 
 A novel's narrator hears a tenant say that a door was locked. A student writes “The narrator witnesses the locked door, which proves the visitor lied.” Check the source of the information, what the tenant actually observed, and what the visitor actually said. Revise the claim to identify the report and the specific doubt it raises. Do not claim a contradiction until both accounts and the relevant circumstances are established. If the user's argument is about the formation of doubt, make that positive inference first; reserve the evidentiary limit for the point where the argument needs it.
