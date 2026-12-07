@@ -62,7 +62,7 @@ Version comparison requires both the baseline and target drafts. Highlighting ca
 
 ## Guides and cases
 
-- [Teaching cases](references/cases.md): the original DeLillo exercises and general, invented situations for testing evidence, inference, formal analysis and citation practice.
+- [Teaching cases](references/cases.md): for testing evidence, inference, formal analysis and citation practice.
 - [Editing guide](references/editing.md): substantive editorial rules, close reading, theory and academic prose.
 - [Multi-round review workflow](references/review-workflow.md): issue tracking, abstracts, citation audits, and version comparison.
 - [Working forms](assets/forms.md): reading triage, evidence requests and paragraph-level revision.
