@@ -14,7 +14,7 @@ How do the tellers use the letter and photograph associated with Charles Bon to 
 
 How do Paul’s two responses to the Fremen custom concerning blindness show the constraints that Fremen law places on imperial power? Begin with Paul’s exchange with Stilgar after the stone burner attack. Pay attention to the way Paul invokes prescient vision to argue that the custom does not apply to him. Use Korba’s trial to examine how Fremen procedure can be invoked in the emperor’s presence. Then return to Paul’s walk into the desert and compare how the custom is understood and applied in the two blindness scenes. Keep the trial in the argument insofar as it clarifies the authority of Fremen law in the final scene. 
 
-## Ernest Hemingway, “A Clean, Well-Lighted Place” | The conditions of staying after dark
+## Ernest Hemingway, *A Clean, Well-Lighted Place* | The conditions of staying after dark
 
 How does the contrast between the café and the bar establish the conditions in which someone can spend the late hours with dignity? Begin with the two waiters’ disagreement over closing time and the old customer’s departure. Then trace the older waiter’s thoughts after he switches off the light, including his reworking of a prayer, to establish what he values about the café. Compare that account with the description of the bar, his brief exchange with the barman, and the prospect of waiting for daylight at home. Use the sequence to assess the roles of light, order, and being allowed to stay.
 
