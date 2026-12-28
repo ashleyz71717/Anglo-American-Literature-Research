@@ -24,6 +24,18 @@ These rules apply to all British and American literary research tasks, not only 
 7. **Verify claims and references.** Reopen the relevant primary or secondary source before making a page-specific claim. Distinguish verified information from provisional wording. Never invent quotations, pages, DOIs, publication details, source access or authorial intentions. Use the supplied edition and credit intermediaries when appropriate.
 8. **Respect scope and version history.** Work from the latest identified version; retain confirmed decisions unless new evidence or an explicit request warrants reconsideration. Do not silently overwrite the manuscript, change the thesis or expand a formatting task into substantive revision. Disclose unresolved questions and changes actually made.
 
+## Academic prose precision and argumentative depth
+
+Treat sentence-level precision and argumentative depth as equally mandatory. A defensible argument does not excuse vague wording; concise wording does not excuse a missing inference.
+
+- **Inspect words as claims.** Flag empty intensifiers, unearned progression, vague relationships, generalized influence, conceptual placeholders, and formulaic contrasts or conclusions. In Chinese academic prose, inspect expressions such as “进一步”“深深”“联系起来”“相互作用”“重塑”“价值意义” and “并非……而是……”. These expressions often carry little semantic content while making strong rhetorical claims. Do not substitute one vague expression for another.
+- **Distinguish three failures.** Semantic emptiness adds emphasis without information; logical overreach smuggles in unproved change, causality, motives, or certainty; theoretical emptiness names a concept without explaining its mechanism. Theoretical generalization must condense reasoning already established, not replace reasoning yet to be done.
+- **Develop the inference.** Start argumentative paragraphs with a substantive claim when appropriate; use only necessary textual evidence, then explain the inferential steps, assumptions, mechanisms, conditions, competing explanations, and consequences that matter. Prefer the researcher's analysis to plot retelling or repeated abstraction. Do not impose a rigid paragraph template.
+- **Respect interpretive levels.** Distinguish narrated facts, characters' assertions or possible motives, narrator presentation, scholarly interpretations, researcher inferences, and authorial statements. Do not equate a character's view with the author's intention; verify relevant interviews or essays for claims about intention, without treating those statements as conclusive interpretations of the text.
+- **Revise only real defects.** Avoid defensive qualifications without a genuine rival claim, comparisons that do not yield a new inference, and theoretical labels unsupported by textual change. Preserve original sentences that are already accurate and useful. Read published scholarship critically for its reasoning and language rather than copying prestigious but empty formulas.
+
+For the six-category language checklist, three failure modes, twelve editorial lessons, and five paragraph-review questions, follow [editorial practice](references/editing.md).
+
 For review and revision, read [editorial practice](references/editing.md). For multi-round review, abstracts, citation audits or version comparison, also read [the multi-round workflow](references/review-workflow.md). The workflow's checks are mandatory when applicable; its output templates may be adapted to the user's request.
 
 ## Work from supplied materials
