@@ -64,6 +64,58 @@ Example (invented): compare “这一叙事策略进一步深化了读者对真�
 
 When editing an abstract, remove sentences that merely summarize the previous sentence or repeat the title. Preserve the paper's demonstrated finding and the level of certainty. See [the multi-round workflow](review-workflow.md) for abstract and citation checks.
 
+## 5A. Precision of Chinese academic prose and depth of argument
+
+This section supplements Section 5. Its examples are Chinese because the targeted faults occur in Chinese scholarly prose. **Sentence-level precision and argumentative depth are equally important.** The shared defect in the expressions below is not that they are insufficiently sophisticated, but that **they carry little semantic content while making strong rhetorical claims** (语义负担很轻，论证姿态却很强).
+
+### Six categories of high-risk expressions
+
+| Category | Typical Chinese expressions | Diagnostic problem |
+| --- | --- | --- |
+| False progression (虚假递进词) | 进一步、不断、逐渐、深化 | Suggests a change of degree or stage without establishing a comparison baseline. |
+| Empty intensification (空泛程度词) | 深深、深刻、复杂、充分、显著 | Increases rhetorical emphasis without adding substantive information about the judgment. |
+| Vague relationships (模糊关系词) | 联系起来、相互作用、相互交织、紧密关联 | Announces a relationship without explaining its nature or mechanism. |
+| Generalized influence (泛化影响词) | 影响、塑造、重塑、推动、促进 | Omits the specific object, process, or outcome of the claimed influence. |
+| Conceptual packaging (概念包装词) | 价值意义、伦理困境、主体性重建、自我救赎 | Replaces a concrete problem with an abstract label and may exaggerate the conclusion. |
+| Mechanical contrast and conclusion (机械转折与总结) | 并非……而是……、不仅……而且……、由此可见、值得注意的是 | Creates the appearance of opposition, progression, or inference without a genuine logical relationship. |
+
+**Example:** “聚合处将人体冷冻与克服死亡联系起来，使保存身体这一技术手段获得了延续生命的价值意义。”
+
+“联系起来” does not explain *how* the institution establishes this connection. “价值意义” does not identify *who* judges the goal worth pursuing or *why*. Removing these expressions exposes the questions the original sentence concealed. Do not simply replace them with different abstractions.
+
+### Three deeper failures
+
+1. **Semantic emptiness (语义空转): words are added, information is not.** Example: “小说深刻揭示了复杂的伦理困境。” Removing “深刻” and “复杂的” loses virtually no substantive information. These modifiers perform no necessary analytical work.
+2. **Logical overreach (逻辑冒进): wording imports a conclusion that has not been proved.** Example: “罗斯进一步认识到技术许诺的局限性。” “进一步” presupposes a prior stage and a demonstrated progression; “认识到” presupposes a settled understanding. If the text only reports that Ross postpones freezing, the sentence exceeds the evidence. This may change the thesis, not merely its style.
+3. **Theoretical emptiness (理论空转): abstract concepts without explanatory power.** Example: “个人情感诉求与技术许诺相互强化。” This neither specifies the direction of the relationship nor explains how a technical possibility becomes a reason for a character's choice. **True theoretical generalization should condense reasoning already completed, not substitute for reasoning yet to be done** (真正的理论概括应当压缩已经完成的推理，而不是代替尚未完成的推理).
+
+### Twelve editorial lessons from sentence review
+
+| Feedback | Mandatory editorial rule |
+| --- | --- |
+| 1. “进一步” and “重塑” | Before asserting progression or transformation, identify the prior state, subsequent change, and textual basis. |
+| 2. A sound sentence | Do not treat all abstract language as defective. Preserve an accurate sentence that performs an argumentative function. |
+| 3. “深深” and “复杂的” | Specify the degree or nature of a claim rather than using adjectives in place of analysis. |
+| 4. “联系起来” and “价值意义” | Explain the type and mechanism of the connection and identify precisely what value is at stake and for whom. |
+| 5. Causes of hesitation | Preserve plausible competing explanations for the same action; do not automatically turn uncertainty about technology into ethical reflection. |
+| 6. Defensive writing | Do not fill the argument with “并非……”“不能简单认为……” or anticipatory rebuttals to objections nobody has made. Use a rebuttal only when a real interpretation requires correction. |
+| 7. “自我救赎” | Claims of redemption or restored agency require evidence of a specified transformation; a single action cannot establish them. |
+| 8. Redundant comparison | A comparison must reveal a consequential difference; do not repeat known information merely to create a transition. |
+| 9. Deep reasoning | Do not stop at “相互作用”. Explain the mechanism, conditions, and theoretical consequences; do not manufacture opposition or contrast. |
+| 10. A basically sound claim | Retain established judgments; do not abstract or rewrite them merely for stylistic novelty. |
+| 11. Another basically sound claim | Repair missing inferential steps rather than repeatedly polishing an already accurate sentence. |
+| 12. Authorial intention | Do not equate a character's attitude with the author's position. Verify interviews, essays, or comparable evidence when discussing intention, and distinguish authorial self-report from textual interpretation. |
+
+### Five questions before revising a paragraph
+
+1. **What exactly does this paragraph establish?** （这一段到底证明了什么？）
+2. **Can the textual evidence support that judgment?** （文本证据能够支持这个判断吗？）
+3. **Is a reasoning step missing between evidence and conclusion?** （从证据到结论，中间是否缺少推理？）
+4. **Does plot summary, abstract wording, or defensive phrasing substitute for argument?** （有没有用情节复述、抽象词或防御性表达代替论证？）
+5. **What has this paragraph advanced beyond the preceding one?** （这一段相对于上一段，究竟推进了什么？）
+
+Prefer a substantive claim, the minimum necessary textual evidence, and sustained original reasoning about mechanisms, premises, conditions, and implications. This is an analytical priority, not a rigid paragraph template. **If a passage is already accurate, do not revise merely for the sake of revision.**
+
 ## 6. Optional humanizer
 
 Use an available humanizer skill when the argument and evidence are sound and substantial stylistic friction remains, or when the researcher requests it. Apply it only to the passage under revision, respecting the explicit online-search rule in SKILL.md and confidentiality of unpublished writing. Record the intended claim, attribution, modality, quotation, term and citation before the pass. Compare the result with the original sentence by sentence. Reject changes that convert a possibility into a fact, shift agency, erase a meaningful ambiguity, alter a quotation or detach a citation. Preserve successful authorial phrasing. When no suitable skill is available, apply the same editorial checks directly. Never promise a particular AI-detector score or treat such a score as a measure of scholarly quality.
